@@ -112,4 +112,8 @@ streamlit run app.py
 ## Conclusion
 
 The Crime Prediction and Monitoring System demonstrates the integration of Data Science, Machine Learning, and Artificial Intelligence to support crime analysis and decision-making. The project helps authorities and researchers understand crime trends and implement preventive measures for public safety.
-# crime-prediction
+
+## Author
+
+Dharshini Mary J 
+B.Tech Artificial Intelligence and Data Science
